@@ -11,7 +11,7 @@ Let's Start.
 
 # 1. Introduction to Cyber Security
 
-## What is Cyber Security?
+## 1.1.1. What is Cyber Security?
 It is an way of protecting (whom): 
 + individuals
 + organizations
@@ -24,4 +24,34 @@ by protecting (what):
 
 from (what): unauthorized access.
  
+## 1.1.2. Protecting Personal Data
+
+Personal data: any information that can uniquely identify you.
+\-> existence: ONLINE & OFFLINE.
+\--> What is considered as personal data:
++ Name
++ Social Security numbers (Aadhaar or PAN, etc.)
++ DoB & PoB
++ Family Information
++ Personal Photos or images that you have exchanged with your family or friends.
+
+Using these information any cyber-criminal can uniquely identify and impersonate an individual that may infringe their privacy and cause serious reputational damage.
+
+
+Data is stored (where):
++ medical data
++ shopping data
++ smart devices
++ bank records
++ employment records
++ educational records
++ etc.
+
+Who wants my data (who):
++ ISP
++ Advertisers
++ Search Engines
++ Social Media Platforms
++ Website that you are visiting
+
 
