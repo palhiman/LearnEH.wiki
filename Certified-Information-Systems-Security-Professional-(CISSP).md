@@ -19,9 +19,9 @@
 
 ## Domain-2: Asset Security
 > Focus Area:
-- digital assets
-- physical assets
-- storage, maintenance, retention & destruction of data
+>> - digital assets
+>> - physical assets
+>> - storage, maintenance, retention & destruction of data
 
 ## Domain-3: Security Architecture & Engineering
 > Focus Area:
