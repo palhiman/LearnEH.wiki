@@ -177,3 +177,34 @@ Key activities:
 - **Against Vulnerabilities**: Regular vulnerability scanning and patch management (part of the Protect function) ensure that known vulnerabilities are addressed. Continuous monitoring and anomaly detection (Detect) also play a key role in spotting and addressing new vulnerabilities before they can be exploited.
 
 
+# ---
+
+## OWASP Security Principles
+
+- first principle is to **minimize** the _**attack surface area**_.
+- secondly **principle of least privilege**, makes sure that users have the least amount of access required to perform their tasks.
+- third is **Defense in Depth** principle states that an organization should have **multiple security controls** that address risks & threats in different ways.
+- fourth principle is **separation of duties** states that _no one should be given so many privileges that they can misuse the system_.
+- **keep security simple** suggests that when implementing security controls avoid complicated solutions because they can become unmanageable.
+- sixth one is **fix security issues correctly**. When an incident occurs, identify the root cause, contain the impact, identify vulnerabilities & conduct test to ensure that remediation is successful.
+- **establish secure defaults** 
+- **fail securely** means that when a control fails it should do so by defaulting to its most secure option.
+- **don't trust services**
+- **avoid security by obscurity**
+
+## NOTE: Security of an application must not rely on keeping the source code secret but other factors such as **reasonable password policies**, **defense in depth**, **business transaction limits**, **solid network architecture** & **audit controls** must also be considered.
+
+
+# Security Audits
+- It is a review of an organizations' security controls, policies and procedures.
+- it can be **internal** or **external**.
+- Internal security audits help security teams identify organizational risk, assess controls & correct compliance issues.
+- audit planning process includes:
+1. establishing the **scope & goals** i.e. **identify** people, assets, policies, procedures and technologies that can impact organization's security posture.
+- it involves _**assessing user permissions**_
+2. conduct **risk assessment** that is focused on identifying potential threats, risks & vulnerabilities.
+3. **controls assessment** involves closely reviewing existing assets and related risks, to ensure internal controls and processes are effective.
+4. **assessing compliance** helps determining that the organization is adhering to necessary compliance regulations.
+5. **communicating results** and recommendations to the stakeholders is of eminence importance because it lists existing risks and how quickly those risks need to be addressed.
+
+
