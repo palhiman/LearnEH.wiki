@@ -61,13 +61,24 @@
 
 ## Domain-6: Security Assessment & Testing
 > Focus Area:
+>> - identify & mitigate risks, threats & vulnerabilities.
 >> - security control testing, collecting & analyzing data -- helps organization's to identify new to mitigate threats, risks & vulnerabilities.
->> - security audits to monitor for risks, threats & vulnerabilities.
+>> - periodical security audits to monitor for risks, threats & vulnerabilities that reduces the probability of data breach.
 
 ## Domain-7: Security Operations
 > Focus Area:
 >> - conducting investigations after any security incident has been identified. Digital & Physical evidences are collected then digital forensic investigation takes place to identify when, how & why the breach occurred.
->> - implement preventive measures 
+>> - investigation of a potential data breach & implementation of preventive measures after any security incident.
+>> - Included following strategies, process & tools:
+>>> + training & awareness
+>>> + reporting & documentation
+>>> + intrusion detection & prevention
+>>> + SIEM tools
+>>> + Log management
+>>> + Incident Management
+>>> + Playbooks (Manuals)
+>>> + Post-breach forensics
+
 
 ## Domain-8: Software Development Security
 > Focus Area:
