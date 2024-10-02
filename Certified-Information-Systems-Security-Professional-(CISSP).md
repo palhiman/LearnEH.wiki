@@ -11,30 +11,49 @@
 
 ## Domain-1: Security & Risk Management
 > Focus area:
->> - define security goals & objectives -- helps in reducing risks to critical assets & data such as PII (Personally identifiable information).
->> - risk mitigation -- procedures and rules that are in place to reduce the impact of a risk.
->> - compliance -- used for developing internal security policies, regulatory requirements and independent standards for any organization.
->> - business continuity -- ability of any organization to maintain its day-2-day productivity by establishing risk disaster recovery plans.
->> - legal regulations -- ??
+>> - define security **goals & objectives** -- helps in reducing risks to critical assets & data such as PII (Personally identifiable information).
+>> - **risk mitigation** -- procedures and rules that are in place to reduce the impact of a risk.
+>> - **compliance** -- used for developing internal security policies, regulatory requirements and independent standards for any organization.
+>> - **business continuity** -- ability of any organization to maintain its day-2-day productivity by establishing risk disaster recovery plans.
+>> - **legal regulations** -- ??
+>> - **professional & organizational ethics**
+>> - **Information Security** -- this process includes:
+>>> - Incident response
+>>> - Vulnerability management
+>>> - Application security
+>>> - Cloud security
+>>> - Infra Security
 
 ## Domain-2: Asset Security
 > Focus Area:
 >> - digital assets
 >> - physical assets
->> - storage, maintenance, retention & destruction of data
+>> - storage, maintenance, retention & destruction of physical or virtual data.
+>> - conducting security impact analysis, establishing a recovery plan, managing data exposure -- all depends on the level of risk associated with each asset.
 
 ## Domain-3: Security Architecture & Engineering
 > Focus Area:
->> - optimize data security with help of tools, systems & processes that are in place to protect assets & data.
->> - shared responsibility
+>> - optimize and manage data security with help of tools, systems & processes that are in place to protect assets & data. ( this process is created by security architects & engineers)
+>> - shared responsibility -- active participation of all individuals who are part of the organization.
+>> - Additional design principles:
+>>> - threat modeling
+>>> - least privilege
+>>> - defense in depth
+>>> - fail securely
+>>> - separation of duties
+>>> - keep it simple
+>>> - zero trust
+>>> - trust but verify
 
 ## Domain-4: Communication & Network Security
 > Focus Area:
->> - managing & security of physical & wireless communications.
+>> - managing & securing physical & wireless communications that can be on-site, remote or cloud communications.
+>> designing network security controls (like restricted network access)
 
 ## Domain-5: Identity & Access Management (IAM)
 > Focus Area:
->> - access & authorization to keep data secure by making sure that users follow already established policies to control & manage assets.
+>> - access & authorization to keep data secure by making sure that users follow already established policies to control & manage assets i.e. by ensuring user identities are trusted & authenticated and that access to physical & virtual assets is authorized.
+>> - IAM uses _**principle of least privilege**_ which means _the concept of granting minimal access & authorization required to complete a task_.
 >> - 4 components of IAM: 1. Identification -- username, access cards, biometric data (fingerprint)
                        2. Authentication -- verification process for proving person's identity (using password or pin)
                        3. Authorization -- after verification is confirmed.
@@ -53,3 +72,11 @@
 ## Domain-8: Software Development Security
 > Focus Area:
 >> - secure coding practices.
+>> - ensure that each phase of software development lifecycle undergoes security review.
+>> - such as:
+>>> - secure design in designing phase
+>>> - secure code review in development & testing phase
+>>> - penetration testing in deployment & implement phase
+
+
+
