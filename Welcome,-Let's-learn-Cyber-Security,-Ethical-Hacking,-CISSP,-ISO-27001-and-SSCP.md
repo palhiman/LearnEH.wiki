@@ -93,3 +93,75 @@ Examples of **administrative** controls:
 - authorization
 - asset classification
 
+
+# CIA Triad
+
+## Confidentiality
+- it states that only **authorized** users can access **specific** assets or data.
+- using _**principle of least privilege**_ can enhance confidentiality
+
+## Integrity
+- idea that the data is **verifiably correct, authentic & reliable**.
+
+## Availability
+- idea that data is accessible to those who are authorized to use it when they require it.
+
+#---
+
+# NIST Cyber Security Framework
+
+- Framework consists of **standards, guidelines & best practices** to manage cybersecurity risk.
+- 5 Core functions
+1. Identify
+2. Protect
+3. Detect
+4. Respond
+5. Recover
+
+## How to use this framework to protect against threats, risks & vulnerabilities ??
+
+
+### 1. **Identify**
+The **Identify** function helps you understand the environment and assets that could be threatened. This step is critical for recognizing potential risks and vulnerabilities.
+
+#### Key activities:
+- **Asset Management**: Inventory and classify your assets (hardware, software, data) to identify what needs protection.
+- **Business Environment**: Understand the business context, mission priorities, and critical services to align cybersecurity efforts.
+- **Governance**: Define organizational policies, roles, and responsibilities for managing cybersecurity risks.
+- **Risk Assessment**: Identify threats, vulnerabilities, and risks by analyzing potential attack vectors (e.g., phishing, malware, insider threats).
+- **Risk Management Strategy**: Develop a risk management approach that includes identifying and prioritizing risks based on their potential impact on the organization.
+
+By clearly understanding your organization's assets and risks, you can focus resources on the most critical areas.
+
+### 2. **Protect**
+The **Protect** function establishes safeguards to ensure critical infrastructure and data are protected against identified threats and vulnerabilities.
+
+#### Key activities:
+- **Access Control**: Limit access to critical systems and data based on roles, responsibilities, and the principle of least privilege.
+- **Awareness and Training**: Implement cybersecurity training for staff to recognize social engineering attacks like phishing and to follow best practices.
+- **Data Security**: Protect data through encryption, secure backups, and strong controls around sensitive information.
+- **Information Protection Processes and Procedures**: Develop security policies, standards, and procedures, such as patch management and system hardening.
+- **Maintenance**: Perform regular updates and patching of systems to address known vulnerabilities.
+- **Protective Technology**: Use firewalls, anti-malware tools, endpoint detection, and other technical defenses to reduce risks.
+
+The goal here is to establish robust defenses that mitigate threats and limit potential damage from vulnerabilities.
+
+### 3. **Detect**
+The **Detect** function focuses on timely discovery of cybersecurity incidents. Without detection capabilities, threats could remain unnoticed for extended periods, causing greater damage.
+
+#### Key activities:
+- **Anomalies and Events**: Monitor systems for unusual activities that could indicate an attack (e.g., network traffic anomalies, login failures).
+- **Security Continuous Monitoring**: Implement continuous monitoring of networks, endpoints, and systems for signs of malicious activity or unauthorized access.
+- **Detection Processes**: Ensure detection capabilities (such as security information and event management, or SIEM, systems) are in place to identify and respond to incidents quickly.
+
+Effective detection is critical to identifying ongoing attacks, reducing their impact, and responding in time.
+
+### 4. **Respond**
+The **Respond** function ensures that once a cybersecurity incident is detected, the organization can effectively contain and mitigate its impact.
+
+#### Key activities:
+- **Response Planning**: Develop and regularly update an incident response plan that outlines the steps to take when a threat is detected.
+- **Communications**: Establish internal and external communication protocols to notify stakeholders during an incident.
+- **Analysis**: Conduct a root cause analysis of incidents to understand how the attack occurred and to prevent future incidents.
+- **Mitigation**: Contain
+
