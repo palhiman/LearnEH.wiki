@@ -118,8 +118,6 @@ Examples of **administrative** controls:
 4. Respond
 5. Recover
 
-## How to use this framework to protect against threats, risks & vulnerabilities ??
-
 
 ### 1. **Identify**
 The **Identify** function helps you understand the environment and assets that could be threatened. This step is critical for recognizing potential risks and vulnerabilities.
@@ -131,7 +129,6 @@ The **Identify** function helps you understand the environment and assets that c
 - **Risk Assessment**: Identify threats, vulnerabilities, and risks by analyzing potential attack vectors (e.g., phishing, malware, insider threats).
 - **Risk Management Strategy**: Develop a risk management approach that includes identifying and prioritizing risks based on their potential impact on the organization.
 
-By clearly understanding your organization's assets and risks, you can focus resources on the most critical areas.
 
 ### 2. **Protect**
 The **Protect** function establishes safeguards to ensure critical infrastructure and data are protected against identified threats and vulnerabilities.
@@ -144,7 +141,6 @@ The **Protect** function establishes safeguards to ensure critical infrastructur
 - **Maintenance**: Perform regular updates and patching of systems to address known vulnerabilities.
 - **Protective Technology**: Use firewalls, anti-malware tools, endpoint detection, and other technical defenses to reduce risks.
 
-The goal here is to establish robust defenses that mitigate threats and limit potential damage from vulnerabilities.
 
 ### 3. **Detect**
 The **Detect** function focuses on timely discovery of cybersecurity incidents. Without detection capabilities, threats could remain unnoticed for extended periods, causing greater damage.
@@ -154,7 +150,6 @@ The **Detect** function focuses on timely discovery of cybersecurity incidents. 
 - **Security Continuous Monitoring**: Implement continuous monitoring of networks, endpoints, and systems for signs of malicious activity or unauthorized access.
 - **Detection Processes**: Ensure detection capabilities (such as security information and event management, or SIEM, systems) are in place to identify and respond to incidents quickly.
 
-Effective detection is critical to identifying ongoing attacks, reducing their impact, and responding in time.
 
 ### 4. **Respond**
 The **Respond** function ensures that once a cybersecurity incident is detected, the organization can effectively contain and mitigate its impact.
@@ -163,5 +158,23 @@ The **Respond** function ensures that once a cybersecurity incident is detected,
 - **Response Planning**: Develop and regularly update an incident response plan that outlines the steps to take when a threat is detected.
 - **Communications**: Establish internal and external communication protocols to notify stakeholders during an incident.
 - **Analysis**: Conduct a root cause analysis of incidents to understand how the attack occurred and to prevent future incidents.
-- **Mitigation**: Contain
+- **Mitigation**: Reduce the severity of incidents by taking immediate action to contain threats. For example, this could involve isolating infected machines, closing vulnerable access points, or terminating malicious processes.
+- **Improvements**: After handling an incident, document lessons learned and update the incident response plan to improve future responses.
+
+### 5. **Recover**
+
+The **Recover** function is about ensuring timely restoration of systems and data after a cybersecurity incident and making improvements to recovery capabilities for future events.
+Key activities:
+
+    **Recovery Planning**: Develop and maintain a disaster recovery and business continuity plan. This should include processes for restoring data from backups, recovering compromised systems, and ensuring operations resume as quickly as possible.
+    **Improvements**: Review and update recovery plans and capabilities based on lessons learned from incidents. This helps ensure you are better prepared for future attacks.
+    **Communications**: Coordinate communications with key stakeholders, including employees, customers, partners, and regulatory bodies, to maintain transparency and trust during and after recovery efforts.
+
+## How to use this framework to protect against threats, risks & vulnerabilities ??
+    **Against Threats**: The NIST CSF framework helps organizations proactively identify and address potential attack vectors (e.g., malware, phishing, insider threats) through robust protections (access controls, firewalls, etc.) and continuous monitoring.
+
+    **Against Risks**: By performing a thorough risk assessment (part of the Identify function), organizations can prioritize which risks to address based on their potential impact and likelihood. The Protect and Respond functions help mitigate these risks through targeted security measures and swift action when incidents occur.
+
+    **Against Vulnerabilities**: Regular vulnerability scanning and patch management (part of the Protect function) ensure that known vulnerabilities are addressed. Continuous monitoring and anomaly detection (Detect) also play a key role in spotting and addressing new vulnerabilities before they can be exploited.
+
 
