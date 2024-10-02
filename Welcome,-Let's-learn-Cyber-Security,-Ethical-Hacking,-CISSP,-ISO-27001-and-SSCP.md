@@ -165,16 +165,15 @@ The **Respond** function ensures that once a cybersecurity incident is detected,
 
 The **Recover** function is about ensuring timely restoration of systems and data after a cybersecurity incident and making improvements to recovery capabilities for future events.
 Key activities:
-
-    **Recovery Planning**: Develop and maintain a disaster recovery and business continuity plan. This should include processes for restoring data from backups, recovering compromised systems, and ensuring operations resume as quickly as possible.
-    **Improvements**: Review and update recovery plans and capabilities based on lessons learned from incidents. This helps ensure you are better prepared for future attacks.
-    **Communications**: Coordinate communications with key stakeholders, including employees, customers, partners, and regulatory bodies, to maintain transparency and trust during and after recovery efforts.
+- **Recovery Planning**: Develop and maintain a disaster recovery and business continuity plan. This should include processes for restoring data from backups, recovering compromised systems, and ensuring operations resume as quickly as possible.
+- **Improvements**: Review and update recovery plans and capabilities based on lessons learned from incidents. This helps ensure you are better prepared for future attacks.
+- **Communications**: Coordinate communications with key stakeholders, including employees, customers, partners, and regulatory bodies, to maintain transparency and trust during and after recovery efforts.
 
 ## How to use this framework to protect against threats, risks & vulnerabilities ??
-    **Against Threats**: The NIST CSF framework helps organizations proactively identify and address potential attack vectors (e.g., malware, phishing, insider threats) through robust protections (access controls, firewalls, etc.) and continuous monitoring.
+- **Against Threats**: The NIST CSF framework helps organizations proactively identify and address potential attack vectors (e.g., malware, phishing, insider threats) through robust protections (access controls, firewalls, etc.) and continuous monitoring.
 
-    **Against Risks**: By performing a thorough risk assessment (part of the Identify function), organizations can prioritize which risks to address based on their potential impact and likelihood. The Protect and Respond functions help mitigate these risks through targeted security measures and swift action when incidents occur.
+- **Against Risks**: By performing a thorough risk assessment (part of the Identify function), organizations can prioritize which risks to address based on their potential impact and likelihood. The Protect and Respond functions help mitigate these risks through targeted security measures and swift action when incidents occur.
 
-    **Against Vulnerabilities**: Regular vulnerability scanning and patch management (part of the Protect function) ensure that known vulnerabilities are addressed. Continuous monitoring and anomaly detection (Detect) also play a key role in spotting and addressing new vulnerabilities before they can be exploited.
+- **Against Vulnerabilities**: Regular vulnerability scanning and patch management (part of the Protect function) ensure that known vulnerabilities are addressed. Continuous monitoring and anomaly detection (Detect) also play a key role in spotting and addressing new vulnerabilities before they can be exploited.
 
 
