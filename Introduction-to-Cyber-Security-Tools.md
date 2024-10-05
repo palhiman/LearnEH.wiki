@@ -11,8 +11,9 @@ Here we will focus on different types of logs & their significance.
 3. **Server Logs**: record of events related to services such as websites, emails or file shares. Also stores login, password & username requests.
 
 - Understanding logs is important because SIEM tools _uses logs_ to **monitor systems** and **detect** security threats.
-
+#---
 # Security Information & Event Management (SIEM) tool
+#---
 - **collects** log
 - **analyzes** log data to monitor **critical** activities in an organization.
 - **provides** _real-time visibility, event monitoring & analysis and automated alerts_.
