@@ -54,10 +54,11 @@
 > Focus Area:
 >> - access & authorization to keep data secure by making sure that users follow already established policies to control & manage assets i.e. by ensuring user identities are trusted & authenticated and that access to physical & virtual assets is authorized.
 >> - IAM uses _**principle of least privilege**_ which means _the concept of granting minimal access & authorization required to complete a task_.
->> - 4 components of IAM: 1. Identification -- username, access cards, biometric data (fingerprint)
-                       2. Authentication -- verification process for proving person's identity (using password or pin)
-                       3. Authorization -- after verification is confirmed.
-                       4. Accountability -- monitoring & recording user actions (login attempts)
+>> - 4 components of IAM: 
+1. Identification -- username, access cards, biometric data (fingerprint)
+2. Authentication -- verification process for proving person's identity (using password or pin)
+3. Authorization -- after verification is confirmed.
+4. Accountability -- monitoring & recording user actions (login attempts)
 
 ## Domain-6: Security Assessment & Testing
 > Focus Area:
