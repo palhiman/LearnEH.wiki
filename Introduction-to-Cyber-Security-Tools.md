@@ -61,3 +61,31 @@ Here we will focus on different types of logs & their significance.
 - developed by the **Open Information Security Foundation** (OISF).
 
 
+# Playbook (an important tool)
+- manual that provides details about any operational action of an organization.
+- it _clarifies what tools should be used in response to a security incident_.
+## Different types of playbooks:
+> 1. Incident response: an attempt to **identify** an attack, **contain** the damage and **mitigate** effects of a security breach. **(_6 Phases_)**
+>> - 1st Phase: **Preparation**
+>>> - documenting
+>>> - staffing plans
+>>> - educating employees/users
+>> - 2nd Phase: **Detection & Analysis**
+>>> - detect & analyze events by using defined processes and technology.
+>> - 3rd Phase: **Containment**
+>>> - prevent further damage
+>>> - reduce impact of incidents
+>> - 4th Phase: **Eradication & Recovery**
+>>> - remove incident artifacts and return to normal operations
+>> - 5th Phase: **Post-Incident activity**
+>>> - Document incidents
+>>> - inform leadership
+>>> - apply 
+- 6th Phase: **Coordination**
+
+2. Security Alerts
+3. Teams-specific
+4. Product-specific purpose
+
+
+
