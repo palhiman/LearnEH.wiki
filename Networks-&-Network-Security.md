@@ -1,5 +1,49 @@
 # M1: Network Architecture
+
+## Structure of a Network
++ **Network**- group of _connected devices_.
++ These connected devices need to _find each other on a network_ so that they can talk to each other. To do so they require some kind of addresses which ensures that communication happens with the right device. We call them **IP and MAC addresses**.
++ Communication between connected devices can occur using two type of networks:
+1) Local Area Network (LAN) - small area.
+2) Wide Area Network (WAN) - large area.
+
+- Network traffic analysis - focus is on **Application and Network Layers**.
+
+## Standard Networking Tools
+- **Hub** - a _network device_ -> **broadcast** packets/information **to every device on the network**.
+- **Switch** - an _intelligent_ _network device_ that establishes connections between specific devices on a network. -> passes data to the intended destination.
+
+- **Router** - a _network device_ -> connects **multiple networks** together.
+
+- **Modem** - device that **connects router to the internet**. 
+
+
+![network_diagram](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/s-oBYPbLT42rx92K21cvxQ_611ef444b75147a5a6e61d82c34b0df1_9i07czTUt71fHdJt2WJV-5cS3YvI7Y1YQdOBF4c19c2wYkhrIu_6f5gYEgtzAKr8DArrVLx6QY6AQNHpMTmD410f6kyDVYNdP1x36o6lrmsv_CRG8iTBfcIZz4FA-g01ceMoYuXTJjCbvwf38YBSWVwB?expiry=1728518400000&hmac=asfM-UI7LS3gBEnqLo0nCoDbHblQgwAWwYlMdgkTk6o)
+
+
+## Cloud Networks
+- **Cloud Computing**, the practice of using remote servers, applications and network services that are hosted on the internet instead of on any physical devices.
+
+- **Cloud network**, collection of server or computers that store resources and data in a remote data center and can be access via the internet.
+
+ - 3 main categories of services provided by the Cloud Service Providers (CSP) such as Google, Microsoft, Amazon, etc.
+1) **SaaS** - suite of application -> hosted on the Cloud server
+2) **IaaS** - **virtual computer components** offered by the CSP that includes _virtual containers_ and _storage_ which are configured remotely through CSP's **API** or **web console**. 
+3) **PaaS** - tools that application developers can use to design custom applications.
+
+![service_of_csp](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/oFV1OH67RJOjAed1pXzAuw_6b34b3019d4d448b9c662ebb39970df1_CS_R-042_iass-paas-and-saas.png?expiry=1728518400000&hmac=6x3fY-pBvIdQIAb6Seuosk2TD6ODXaESdMrDGbXw5EM)
+
+
+
+## TCP/IP Model
+
+
+
+
+
+
 # M2: Network Operations
 # M3: Secure against network intrusions
 # M4: Security Hardening
+
 
