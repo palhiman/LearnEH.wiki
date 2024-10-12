@@ -16,6 +16,16 @@
 + 4 Phases of boot process
 1. Bootstrap 
 2. Bootloader
-3. 
+3. Kernel 
+4. Initialization
+
 ![image](https://github.com/user-attachments/assets/b17e3071-6fe5-47f4-8b90-7221b6265e7d)
+
+## 1.1 Bootstrap phase
+- responsible for **testing & bringing hardware up**
+- find the _location of the bootloader_.
+- Options:
+i) BIOS
+ii) UEFI/EFI
+iii) PXE
 
