@@ -14,5 +14,8 @@
 
 # 1. Linux Boot Process
 + 4 Phases of boot process
+1. Bootstrap 
+2. Bootloader
+3. 
 ![image](https://github.com/user-attachments/assets/b17e3071-6fe5-47f4-8b90-7221b6265e7d)
 
