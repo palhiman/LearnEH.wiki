@@ -35,10 +35,29 @@
 
 
 
-## TCP/IP Model
+## TCP/IP Model (Transmission Control Protocol/Internet Protocol)
+- Data packets - a **basic unit of information** traveling from one device to another within a network.
+- **Movement** of data packets **indicates** how network is performing. Network performance is **measured** by bandwidth.
+- **Bandwidth**is the _amount of data a device receives per unit time_.
 
+- TCP - an **internet communication protocol** allowing _two devices to form a connection and stream data_.
+- IP - comprised of set of standards used for **routing and addressing data packets** between devices on the network.
+- **Ports** - a _software based location_ which organizes the **sending & receiving** of data between devices on a network.
+- **Ports** also _**divide** network traffic into segments **based** on the service that is being used between two devices_.
+- Data packets consists of **instructions** telling the _receiving device_ what to do with the information. 
+- **Instructions** comes in form of a _port number_. 
 
+- 4 Layers of TCP/IP model
 
+![image](https://github.com/user-attachments/assets/577ca544-88a8-4840-a02b-aa545a948e9e)
+
++ Layer-1: Network Access - deals with **creation of data packets** & **transmission** of these packets across a network.
++ Layer-2: Internet - in this layer where **IP addresses** are attached to data packets to indicate the location of sender & receiver. 
+- deals with _how networks connect to each other_.
++ Layer-3: Transport - it ** controls the flow of traffic **; _permit or deny communication with other devices_; **keeps information about status of the connection**; also ** error control of packets**.
++ Layer-4: Application - protocols determine how the data packets interact with receiving devices.
+
+![image](https://github.com/user-attachments/assets/6922005c-3b8e-40ca-8991-a1f58aec8ef4)
 
 
 
