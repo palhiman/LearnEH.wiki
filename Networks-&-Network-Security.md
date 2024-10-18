@@ -80,6 +80,9 @@
 
 ![image](https://github.com/user-attachments/assets/6922005c-3b8e-40ca-8991-a1f58aec8ef4)
 
+## Common ports & protocols
+
+![image](https://github.com/user-attachments/assets/9e01baf2-40fc-42a7-9514-4b3792d1b16e)
 
 
 # M2: Network Operations
