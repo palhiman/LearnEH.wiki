@@ -33,6 +33,27 @@
 
 ![service_of_csp](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/oFV1OH67RJOjAed1pXzAuw_6b34b3019d4d448b9c662ebb39970df1_CS_R-042_iass-paas-and-saas.png?expiry=1728518400000&hmac=6x3fY-pBvIdQIAb6Seuosk2TD6ODXaESdMrDGbXw5EM)
 
+## The OSI Model (Open System Interconnection)
+
+![image](https://github.com/user-attachments/assets/6cbd9ffd-7020-4207-b345-3966a7e8ead2)
+
+![image](https://github.com/user-attachments/assets/7ce4b349-6647-4ca6-9368-0b7f48b9a142)
+
+![image](https://github.com/user-attachments/assets/cfc32d6e-c5eb-4fe6-af7c-608945460d43)
+
+![image](https://github.com/user-attachments/assets/b2f863ee-8709-4c1f-95c2-f897f4eef06e)
+
+
+![image](https://github.com/user-attachments/assets/538481a7-c3a2-4b56-8837-555fd8b4608a)
+
+
+![image](https://github.com/user-attachments/assets/73f737b8-3f24-4591-85df-474414b49ee4)
+
+
+![image](https://github.com/user-attachments/assets/7446f353-18be-4ef7-ab3b-14ef0a3ee261)
+
+
+![image](https://github.com/user-attachments/assets/f907d71b-e162-4e42-a872-a1fab31a8fb3)
 
 
 ## TCP/IP Model (Transmission Control Protocol/Internet Protocol)
@@ -49,7 +70,7 @@
 
 - 4 Layers of TCP/IP model
 
-![image](https://github.com/user-attachments/assets/577ca544-88a8-4840-a02b-aa545a948e9e)
+
 
 + Layer-1: Network Access - deals with **creation of data packets** & **transmission** of these packets across a network.
 + Layer-2: Internet - in this layer where **IP addresses** are attached to data packets to indicate the location of sender & receiver. 
