@@ -86,6 +86,22 @@
 
 
 # M2: Network Operations
+1. Network layer does following operations:
+- organizes the _addressing_ & _delivery_ of data packets across the network from *source* to *destination* device.
+- destination IP address is embedded within  the header of each data packet.
+- Header information communicates following information:
+i) source IP address
+ii) size of the packet
+iii) which protocol is used
+
+![image](https://github.com/user-attachments/assets/dca71d08-1c8e-4bd9-a133-31da2e8c62e5)
+
+![image](https://github.com/user-attachments/assets/c95620f4-1a23-4830-b359-b1f7bcf5b9b6)
+
+- IPv4 vs IPv6
+![image](https://github.com/user-attachments/assets/82e96ea9-76c3-415b-bcd9-749c57d87115)
+
+
 # M3: Secure against network intrusions
 # M4: Security Hardening
 
