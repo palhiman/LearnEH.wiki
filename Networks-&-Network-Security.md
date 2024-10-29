@@ -85,7 +85,6 @@
 ![image](https://github.com/user-attachments/assets/9e01baf2-40fc-42a7-9514-4b3792d1b16e)
 
 
-# M2: Network Operations
 1. Network layer does following operations:
 - organizes the _addressing_ & _delivery_ of data packets across the network from *source* to *destination* device.
 - destination IP address is embedded within  the header of each data packet.
@@ -98,8 +97,37 @@ iii) which protocol is used
 
 ![image](https://github.com/user-attachments/assets/c95620f4-1a23-4830-b359-b1f7bcf5b9b6)
 
-- IPv4 vs IPv6
 ![image](https://github.com/user-attachments/assets/82e96ea9-76c3-415b-bcd9-749c57d87115)
+
+
+# M2: Network Operations
+
+## Common Network Protocol
+### 1. Communication Protocols
+- TCP
+- UDP
+- HTTP
+- DNS
+
+### 2. Management Protocols
+- SNMP
+- ICMP
+
+### 3. Security Protocols
+- HTTPS
+- SFTP
+
+## *Network Address Translation* (NAT)
+- NAT is part of Layer 2 and Layer 3 of the TCP/IP Model.
+
+![image](https://github.com/user-attachments/assets/30f9038c-12c7-4fa4-a6ef-91148b184b71)
+
+## *Dynamic Host Configuration Protocol* (DHCP)
+- A *management* protocol.
+- an application layer protocol
+- works with the router to assign a unique IP address to each device and provide the addresses of the appropriate DNS and default gateway for each device.
+- _DHCP server_ operates on *UDP port 67*.
+- _DHCP Client_ operates on *UDP port 68*.
 
 
 # M3: Secure against network intrusions
