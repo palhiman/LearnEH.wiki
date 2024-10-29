@@ -129,7 +129,16 @@ iii) which protocol is used
 - _DHCP server_ operates on *UDP port 67*.
 - _DHCP Client_ operates on *UDP port 68*.
 
+## *Address Resolution Protocol* (ARP)
+- a network access layer protocol in TCP/IP model.
+- translate the IP addresses that are found in data packets into the MAC address of the hardware device.
+- Each device on the network performs ARP.
+- Each device on the network keeps track of matching IP and MAC addresses in an ARP cache.
 
+## *Post Office Protocol* (POP)
+- an application layer protocol
+- used for managing and retrieving email from a mail server.
+- 
 # M3: Secure against network intrusions
 # M4: Security Hardening
 
