@@ -138,7 +138,31 @@ iii) which protocol is used
 ## *Post Office Protocol* (POP)
 - an application layer protocol
 - used for managing and retrieving email from a mail server.
-- 
+
+# Wireless Communication Protocols
+- Wireless Ethernet Compatibility Alliance (WECA)
+- Wi-Fi standards & protocols are based on IEEE 802.11.
+ 
+## Wired Equivalent Privacy (WEP)
+- it is wireless security protocol developed in 1999 that provide same level of privacy as any wired network would provide.
+- **FLAW** how the encryption was used as it was vulnerable to basic brute force attack.
+
+## Wi-Fi Protected Access (WPA)
+- developed in 2003, addressed the **encryption** issues that was present in WEP by using a protocol called **_Temporal Key Integrity Protocol_**(TKIP).
+- it included __message integrity check__ that includes __message authentication tag with each transmission__. So, if any _malicious actor_ tries to alter the transmission in any way or resend, WPA's integrity check mechanism will identify the attack and will reject the transmission.
+- **FLAW** vulnerable to __KRACK attack__ i.e. malicious actors use key re-installation attack to decrypt transmissions using WPA by inserting themselves in the **WPA Handshake process** and then inserts a new encryption key.
+
+## Wi-Fi Protected Access 2 (WPA2)
+- released in 2004 with some improvements over WPA by using Advanced Encryption Standards (AES).
+- also improves use of TKIP.
+- uses the **Counter Mode Cipher Block Chain Message Authentication Protocol (CCMP)** as it provide **encapsulation** and ensures **message authentication & integrity**.
+- **FLAW** also vulnerable to __KRACK attack__.
+
+## Wi-Fi Protected Access 3 (WPA3)
+- released in 2018.
+- it addresses the authentication handshake vulnerability to KRACK attacks of WPA2.
+- uses **Simultaneous Authentication of Equal (SAE)**, which is a **password-authenticated, cipher-key-sharing agreement**.
+
 # M3: Secure against network intrusions
 # M4: Security Hardening
 
